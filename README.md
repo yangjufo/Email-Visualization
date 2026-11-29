@@ -10,9 +10,16 @@ The task is to analyze emails from a company, including inner and outer ones. He
 
 ## Tools
 ### Python
-For data cleaning and processing, we use python here, because there are lots of libraries useful for this task, such as ntlk, panda, etc.
+For offline data cleaning and processing (`address_data.py`), we used Python libraries such as `nltk` and `pandas`.
 
-We also use Django to build a simple project, so we can deploy more easily.
+### Static Hosting (GitHub Pages)
+The visualization site is pure static HTML/JS/CSS + CSV/JSON data and is hosted directly on GitHub Pages (`https://emails.jianyang995.com/`).
+
+To preview locally:
+```bash
+python3 -m http.server 8000
+```
+Then open `http://localhost:8000/`.
 
 ### D3.js
 Most pages are implemented with [D3.js](https://d3js.org/). Simply go to the website and you will find something interesting and powerful.

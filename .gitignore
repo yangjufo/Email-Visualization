@@ -1,18 +1,14 @@
 # data
 data/source_data/
 
-# python enviroment
+# python environment
 env/
 
 # python cache
-__pycache__
+__pycache__/
 
 # intellij
 .idea/
 
-# database
-db.sqlite3
-migrations
-
-# static
-static/
+# macOS
+.DS_Store
